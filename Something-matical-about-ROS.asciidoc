@@ -1,0 +1,2 @@
+1.the link about ROS use kinect
+ http://www.cnblogs.com/zxouxuewei/p/5272875.html
